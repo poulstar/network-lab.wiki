@@ -7,7 +7,7 @@ docker pull ghcr.io/poulstar/network_lab
 ```
 
 Container includes:
-- Based on Ubuntu container
+- Based on Ubuntu 22.04.02 container
 - APT package installer
 - OpenSSH-server, SSH server 
 - Htop, Performance monitoring
